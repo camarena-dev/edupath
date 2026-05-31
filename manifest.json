@@ -1,0 +1,19 @@
+{
+  "name": "EduPath - Aprendizaje Adaptativo",
+  "short_name": "EduPath",
+  "description": "Plataforma móvil de aprendizaje adaptativo con cursos interactivos, seguimiento de progreso y sistema de logros.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0d1a",
+  "theme_color": "#7c6ff7",
+  "lang": "es",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "src/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "src/assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "screenshots": [
+    { "src": "src/assets/screen-home.png", "sizes": "390x844", "type": "image/png", "label": "Pantalla principal" }
+  ]
+}
