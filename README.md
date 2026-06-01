@@ -310,16 +310,8 @@ python3 -m http.server 8080
 ## Créditos
 
 Desarrollado como proyecto académico de la carrera de **Ingeniería en Sistemas Computacionales**  
-**Instituto Tecnológico de Ciudad Victoria (ITCV)** — 2026
+**Instituto Tecnológico de Ciudad Victoria (ITCV)**  2026
 
-| Rol | Nombre |
-|---|---|
-| Desarrollo Full Stack | Estudiante ITCV |
-| Diseño UI/UX | Estudiante ITCV |
-| Asesor Académico | Docente ITCV |
 
 **Stack tecnológico**: HTML5, CSS3 (Custom Properties), JavaScript ES2022+, IndexedDB, Service Worker API, PWA
 
----
-
-*Documento generado para entrega académica — Proyecto de Aplicación Móvil*
